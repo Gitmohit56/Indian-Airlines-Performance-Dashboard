@@ -1,0 +1,41 @@
+# ✈️ Indian Airlines Performance Dashboard
+
+## 📊 Project Overview
+This project is an interactive Indian Airlines Performance Dashboard developed using Microsoft Power BI. It provides insights into airline performance, passenger traffic, customer ratings, estimated profitability, and operational efficiency.
+
+## 🎯 Project Objectives
+- Analyze passenger traffic across airlines.
+- Track monthly passenger trends.
+- Compare airline performance.
+- Analyze customer ratings.
+- Monitor estimated airline profits.
+- Understand fuel efficiency and CO₂ emissions.
+
+## 📈 Dashboard Features
+- Airline-wise Passenger Analysis
+- Monthly Passenger Trend
+- Airline Ratings
+- Estimated Profit by Airline
+- Passenger Capacity
+- CO₂ Emissions per Passenger
+- Fuel Efficiency
+- Average Flight Duration
+- Interactive Airline and Route Filters
+
+## 🛠️ Tools & Technologies
+- Microsoft Power BI
+- Data Visualization
+- Data Analytics
+- Interactive Dashboard Design
+
+## 💡 Key Learnings
+- Dashboard development
+- Data analysis and visualization
+- Interactive filtering
+- Presenting business insights through data
+
+## 👨‍💻 Author
+GitHub: Gitmohit56
+
+---
+**If you find this project useful, feel free to explore the repository!**
